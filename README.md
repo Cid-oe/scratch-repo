@@ -5,3 +5,5 @@ Scratch repository for legitimate GitHub workflow & achievement testing.
 - Added initial project notes.
 ## Contributors
 - Paired workflow verification.
+## Notes
+- Added initial project notes.
